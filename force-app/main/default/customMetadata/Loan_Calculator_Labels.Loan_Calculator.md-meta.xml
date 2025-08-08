@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Loan Calculator</label>
+    <protected>false</protected>
+    <values>
+        <field>AutoLoan__c</field>
+        <value xsi:type="xsd:string">AUTO LOAN</value>
+    </values>
+    <values>
+        <field>CalculateButtonLabel__c</field>
+        <value xsi:type="xsd:string">CALCULATE</value>
+    </values>
+    <values>
+        <field>CalculatorHeading__c</field>
+        <value xsi:type="xsd:string">LOAN EMI CALCULATOR</value>
+    </values>
+    <values>
+        <field>CancelButtonLabel__c</field>
+        <value xsi:type="xsd:string">CLEAR</value>
+    </values>
+    <values>
+        <field>DownPaymentLabel__c</field>
+        <value xsi:type="xsd:string">DOWN PAYMENT</value>
+    </values>
+    <values>
+        <field>DownPayment_DefaultError__c</field>
+        <value xsi:type="xsd:string">Down payment must be more than</value>
+    </values>
+    <values>
+        <field>DownPayment_LoanPriceError__c</field>
+        <value xsi:type="xsd:string">Down payment must be less than Loan price.</value>
+    </values>
+    <values>
+        <field>HomeLoanLabel__c</field>
+        <value xsi:type="xsd:string">HOME LOAN</value>
+    </values>
+    <values>
+        <field>HomePriceLabel__c</field>
+        <value xsi:type="xsd:string">HOME PRICE</value>
+    </values>
+    <values>
+        <field>InMonthsOrYears__c</field>
+        <value xsi:type="xsd:string">IN MONTHS</value>
+    </values>
+    <values>
+        <field>InterestRateLabel__c</field>
+        <value xsi:type="xsd:string">INTEREST RATE</value>
+    </values>
+    <values>
+        <field>LoanPriceErrorMessage__c</field>
+        <value xsi:type="xsd:string">Max loan amount allowed is ${maxLoanAmount}</value>
+    </values>
+    <values>
+        <field>LoanPriceLabel__c</field>
+        <value xsi:type="xsd:string">LOAN AMOUNT</value>
+    </values>
+    <values>
+        <field>LoanTenureLabel__c</field>
+        <value xsi:type="xsd:string">LOAN LENGTH</value>
+    </values>
+    <values>
+        <field>LoanType__c</field>
+        <value xsi:type="xsd:string">LOAN TYPE</value>
+    </values>
+    <values>
+        <field>MonthlyEMILabel__c</field>
+        <value xsi:type="xsd:string">MONTHLY EMI</value>
+    </values>
+    <values>
+        <field>NewCombustionLabel__c</field>
+        <value xsi:type="xsd:string">NEW COMBUSTION</value>
+    </values>
+    <values>
+        <field>NewHybridElectricLabel__c</field>
+        <value xsi:type="xsd:string">NEW HYBRID|ELECTRIC</value>
+    </values>
+    <values>
+        <field>PersonalLoanLabel__c</field>
+        <value xsi:type="xsd:string">PERSONAL LOAN</value>
+    </values>
+    <values>
+        <field>PreOwnedCertifiedLabel__c</field>
+        <value xsi:type="xsd:string">PRE OWNED CERTIFIED</value>
+    </values>
+    <values>
+        <field>PrincipalAmountLabel__c</field>
+        <value xsi:type="xsd:string">PRINCIPAL AMOUNT</value>
+    </values>
+    <values>
+        <field>TotalAmountLabel__c</field>
+        <value xsi:type="xsd:string">TOTAL AMOUNT</value>
+    </values>
+    <values>
+        <field>TotalInterestLabel__c</field>
+        <value xsi:type="xsd:string">TOTAL INTEREST</value>
+    </values>
+    <values>
+        <field>UsedVehicleLabel__c</field>
+        <value xsi:type="xsd:string">USED VEHICLE</value>
+    </values>
+    <values>
+        <field>VehiclePriceLabel__c</field>
+        <value xsi:type="xsd:string">VEHICLE PRICE</value>
+    </values>
+    <values>
+        <field>VehicleTypeLabel__c</field>
+        <value xsi:type="xsd:string">VEHICLE TYPE</value>
+    </values>
+</CustomMetadata>

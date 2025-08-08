@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Loan Calculator</label>
+    <protected>false</protected>
+    <values>
+        <field>Auto_Loan_Down_Payment_Rate__c</field>
+        <value xsi:type="xsd:double">0.0</value>
+    </values>
+    <values>
+        <field>Auto_Loan_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">6.5</value>
+    </values>
+    <values>
+        <field>Auto_Loan_Max_Loan_Tenure__c</field>
+        <value xsi:type="xsd:double">96.0</value>
+    </values>
+    <values>
+        <field>BackgroundColorAfterActive__c</field>
+        <value xsi:type="xsd:string">#1487BB</value>
+    </values>
+    <values>
+        <field>ButtonColor__c</field>
+        <value xsi:type="xsd:string">#003B55</value>
+    </values>
+    <values>
+        <field>ButtonTextColor__c</field>
+        <value xsi:type="xsd:string">#FEFEFF</value>
+    </values>
+    <values>
+        <field>CalculatorBgcolor__c</field>
+        <value xsi:type="xsd:string">linear-gradient(90deg, #062B55 0%, #1487BB 100%)</value>
+    </values>
+    <values>
+        <field>Currency__c</field>
+        <value xsi:type="xsd:string">INR,BMD,USD,GBP,CAD</value>
+    </values>
+    <values>
+        <field>Default_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">7.0</value>
+    </values>
+    <values>
+        <field>Default_Principal__c</field>
+        <value xsi:type="xsd:double">75000.0</value>
+    </values>
+    <values>
+        <field>Default_Tenure__c</field>
+        <value xsi:type="xsd:double">48.0</value>
+    </values>
+    <values>
+        <field>Down_payment_percentage__c</field>
+        <value xsi:type="xsd:double">20.0</value>
+    </values>
+    <values>
+        <field>FontColor__c</field>
+        <value xsi:type="xsd:string">#FEFEFF</value>
+    </values>
+    <values>
+        <field>FontFamily__c</field>
+        <value xsi:type="xsd:string">Salesforce Sans, Arial, sans-serif</value>
+    </values>
+    <values>
+        <field>FontInputColor__c</field>
+        <value xsi:type="xsd:string">#B1B9C1</value>
+    </values>
+    <values>
+        <field>Home_Loan_Down_Payment_Rate__c</field>
+        <value xsi:type="xsd:double">20.0</value>
+    </values>
+    <values>
+        <field>Home_Loan_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">6.7</value>
+    </values>
+    <values>
+        <field>Home_Loan_Max_Loan_Tenure__c</field>
+        <value xsi:type="xsd:double">84.0</value>
+    </values>
+    <values>
+        <field>Hybrid_Vehicle_Base_Rate__c</field>
+        <value xsi:type="xsd:double">6.25</value>
+    </values>
+    <values>
+        <field>Hybrid_Vehicle_Down_Payment_Rate__c</field>
+        <value xsi:type="xsd:double">0.0</value>
+    </values>
+    <values>
+        <field>Hybrid_Vehicle_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">6.25</value>
+    </values>
+    <values>
+        <field>Hybrid_Vehicle_Max_Loan_Tenure__c</field>
+        <value xsi:type="xsd:double">84.0</value>
+    </values>
+    <values>
+        <field>Hybrid_Vehicle_Variable_Rate__c</field>
+        <value xsi:type="xsd:double">0.0</value>
+    </values>
+    <values>
+        <field>InputBackGroundColor__c</field>
+        <value xsi:type="xsd:string">#FFFFFF</value>
+    </values>
+    <values>
+        <field>LoanTenure__c</field>
+        <value xsi:type="xsd:string">12,24,36,48,60,72,84,96</value>
+    </values>
+    <values>
+        <field>LoanType__c</field>
+        <value xsi:type="xsd:string">1:Auto Loan,2:Home Loan,3:Personal Loan</value>
+    </values>
+    <values>
+        <field>Max_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">15.0</value>
+    </values>
+    <values>
+        <field>Max_Principal__c</field>
+        <value xsi:type="xsd:double">150000.0</value>
+    </values>
+    <values>
+        <field>Max_Term__c</field>
+        <value xsi:type="xsd:double">120.0</value>
+    </values>
+    <values>
+        <field>Min_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">0.0</value>
+    </values>
+    <values>
+        <field>Min_Principal__c</field>
+        <value xsi:type="xsd:double">10000.0</value>
+    </values>
+    <values>
+        <field>Min_Term__c</field>
+        <value xsi:type="xsd:double">12.0</value>
+    </values>
+    <values>
+        <field>New_Vehicle_Base_Rate__c</field>
+        <value xsi:type="xsd:double">6.25</value>
+    </values>
+    <values>
+        <field>New_Vehicle_Down_Payment_Rate__c</field>
+        <value xsi:type="xsd:double">10.0</value>
+    </values>
+    <values>
+        <field>New_Vehicle_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">6.5</value>
+    </values>
+    <values>
+        <field>New_Vehicle_Max_Loan_Tenure__c</field>
+        <value xsi:type="xsd:double">72.0</value>
+    </values>
+    <values>
+        <field>New_Vehicle_Variable_Rate__c</field>
+        <value xsi:type="xsd:double">0.25</value>
+    </values>
+    <values>
+        <field>Personal_Loan_Down_Payment_Rate__c</field>
+        <value xsi:type="xsd:double">0.0</value>
+    </values>
+    <values>
+        <field>Personal_Loan_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">6.5</value>
+    </values>
+    <values>
+        <field>Personal_Loan_Max_Loan_Tenure__c</field>
+        <value xsi:type="xsd:double">60.0</value>
+    </values>
+    <values>
+        <field>Pre_Owner_Down_Payment_Rate__c</field>
+        <value xsi:type="xsd:double">20.0</value>
+    </values>
+    <values>
+        <field>Pre_Owner_Max_Loan_Tenure__c</field>
+        <value xsi:type="xsd:double">60.0</value>
+    </values>
+    <values>
+        <field>Pre_Owner_Vehicle_Base_Rate__c</field>
+        <value xsi:type="xsd:double">6.25</value>
+    </values>
+    <values>
+        <field>Pre_Owner_Vehicle_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">7.5</value>
+    </values>
+    <values>
+        <field>Pre_Owner_Vehicle_Variable_Rate__c</field>
+        <value xsi:type="xsd:double">1.25</value>
+    </values>
+    <values>
+        <field>Used_Vehicle_Base_Rate__c</field>
+        <value xsi:type="xsd:double">6.25</value>
+    </values>
+    <values>
+        <field>Used_Vehicle_Down_Payment_Rate__c</field>
+        <value xsi:type="xsd:double">25.0</value>
+    </values>
+    <values>
+        <field>Used_Vehicle_Interest_Rate__c</field>
+        <value xsi:type="xsd:double">7.5</value>
+    </values>
+    <values>
+        <field>Used_Vehicle_Max_Loan_Tenure__c</field>
+        <value xsi:type="xsd:double">48.0</value>
+    </values>
+    <values>
+        <field>Used_Vehicle_Variable_Rate__c</field>
+        <value xsi:type="xsd:double">1.25</value>
+    </values>
+    <values>
+        <field>VehicleType__c</field>
+        <value xsi:type="xsd:string">1:New vehicle,2:New Hybrid/Electric vehicles,3:Certified pre owned,4:Used Vehicle</value>
+    </values>
+</CustomMetadata>

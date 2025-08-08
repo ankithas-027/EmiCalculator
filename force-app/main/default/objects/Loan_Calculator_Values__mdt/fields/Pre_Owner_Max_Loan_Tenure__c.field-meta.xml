@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pre_Owner_Max_Loan_Tenure__c</fullName>
+    <description>This is the default maximum duration for Pre Owned Vehicle loans, entered in months. Common values include 12, 24, 36, 48, 60, etc., where 60 months equals 5 years.</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Enter the maximum loan tenure in months. For example, 5 years = 60</inlineHelpText>
+    <label>Pre Owner Max Loan Tenure</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

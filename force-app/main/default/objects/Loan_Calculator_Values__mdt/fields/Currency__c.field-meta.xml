@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Currency__c</fullName>
+    <description>Provide a list of currency codes to be displayed in the UI. Use standard 3-letter ISO codes (e.g., INR for Indian Rupee, USD for US Dollar, BMD for Bermudian Dollar), separated by commas with no spaces.</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>&quot;Enter currency codes separated by commas. For example: INR, USD, BMD.&quot;</inlineHelpText>
+    <label>Currency</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

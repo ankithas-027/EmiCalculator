@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Vehicle_Down_Payment_Rate__c</fullName>
+    <description>This is the minimum percentage of the total loan amount that the customer must pay upfront for a New Vehicle loan. Enter only the numeric value (e.g., 10 for 10%).</description>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Enter the minimum down payment rate in percent. For example: 10</inlineHelpText>
+    <label>New Vehicle Down Payment Rate</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <type>Percent</type>
+</CustomField>

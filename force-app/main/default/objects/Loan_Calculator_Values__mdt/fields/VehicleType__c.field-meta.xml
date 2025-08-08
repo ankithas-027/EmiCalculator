@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VehicleType__c</fullName>
+    <description>Specify Four Vehicle types using a numbered format separated by commas. Example: 1:Auto Loan, 2:Home Loan, 3:Personal Loan. Only three types are allowed.</description>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Enter exactly four Vehicle types in this format: 1:New vehicle,2:New Hybrid/Electric vehicles,3:Certified pre owned,4:Used Vehicle.</inlineHelpText>
+    <label>VehicleType</label>
+    <required>false</required>
+    <type>TextArea</type>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CalculatorBgcolor__c</fullName>
+    <description>Specify the background color for the calculator body. You can use a hex color code like #ffffff or a valid CSS color name like white.</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Enter the calculator body color in hex code (e.g., #ffffff) or color name (e.g., white).</inlineHelpText>
+    <label>CalculatorBgcolor</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

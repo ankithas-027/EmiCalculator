@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCLVehicloanDownPayment</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+    Hybrid_Vehicle_Down_Payment_Rate__c &lt; Auto_Loan_Down_Payment_Rate__c,
+    Hybrid_Vehicle_Down_Payment_Rate__c &gt; 100,
+
+    New_Vehicle_Down_Payment_Rate__c &lt; Auto_Loan_Down_Payment_Rate__c,
+    New_Vehicle_Down_Payment_Rate__c &gt; 100,
+
+    Pre_Owner_Down_Payment_Rate__c &lt; Auto_Loan_Down_Payment_Rate__c,
+    Pre_Owner_Down_Payment_Rate__c &gt; 100,
+
+    Used_Vehicle_Down_Payment_Rate__c &lt; Auto_Loan_Down_Payment_Rate__c,
+    Used_Vehicle_Down_Payment_Rate__c &gt; 100
+)</errorConditionFormula>
+    <errorMessage>Vehicle Down Payment Rates must be ≥ Auto Loan Down Payment Rate and ≤ 100.</errorMessage>
+</ValidationRule>

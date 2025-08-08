@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LoanTenure__c</fullName>
+    <description>The loan tenure determines the repayment period over which your EMIs (Equated Monthly Installments) will be calculated. Please enter the duration in full months. Common tenures include 12, 24, 36, 48, 60, 72, and 84 months.&quot;</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Enter the loan tenure in months (e.g., 12, 24, 36, 48, 60, 72, 84).</inlineHelpText>
+    <label>LoanTenure</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

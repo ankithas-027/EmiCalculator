@@ -1,0 +1,166 @@
+<template>
+    <div class="wrapper">
+        <div class="container">
+            <div class="title">
+                {label.CalculatorHeading}<hr>
+            </div>
+            <p class="type-heading">{label.LoanType}</p>
+            <div class="loan-type-div">
+                <div class="loan-item" data-value={loanTypeValue.AutoLoan.value} data-interest={loanTypeValue.AutoLoan.interest} data-maxtenure={loanTypeValue.AutoLoan.maxtenure} data-downpayment={loanTypeValue.AutoLoan.downpayment} onclick={handleLoanType}>
+                    <div class={styleForAutoLoan}>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40px" height="40px">
+                            ;
+                            <use href={vehicleLoanURL}></use>
+                        </svg>
+                    </div>
+                    <p class="loan-item-name">{label.AutoLoan}</p>
+                </div>
+                <div class="loan-item" data-value={loanTypeValue.HomeLoan.value} data-interest={loanTypeValue.HomeLoan.interest} data-maxtenure={loanTypeValue.HomeLoan.maxtenure} data-downpayment={loanTypeValue.HomeLoan.downpayment} onclick={handleLoanType}>
+                    <div class={styleForHomeLoan}>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40px" height="40px">
+                            ;
+                            <use href={homeLoanURL}></use>
+                        </svg>
+                    </div>
+                    <p class="loan-item-name">{label.HomeLoan}</p>
+                </div>
+                <div class="loan-item" data-value={loanTypeValue.PersonalLoan.value} data-interest={loanTypeValue.PersonalLoan.interest} data-maxtenure={loanTypeValue.PersonalLoan.maxtenure} data-downpayment={loanTypeValue.PersonalLoan.downpayment} onclick={handleLoanType}>
+                    <div class={styleForPersonalLoan}>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40px" height="40px">
+                            ;
+                            <use href={personalLoanURL}></use>
+                        </svg>
+                    </div>
+                    <p class="loan-item-name">{label.PersonalLoan}</p>
+                </div>
+            </div>
+            <div if:true={isVehicle}>
+                <p class="type-heading-vehicle" >{label.VehicleType}</p>
+                <div class="vehicle-type-div" >
+                    <div class="vehicle-item" data-value={vehicleTypeValue.Newvehicle.value} data-interest={vehicleTypeValue.Newvehicle.interest} data-maxtenure={vehicleTypeValue.Newvehicle.maxtenure} data-downpayment={vehicleTypeValue.Newvehicle.downpayment} onclick={handleCarLoanType}>
+                        <div class={styleForNewCombustion}>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40px" height="40px">
+                                ;
+                                <use href={newVehicleURL}></use>
+                            </svg>
+                        </div>
+                        <p class="vehicle-item-name">{label.NewCombustion}</p>
+                    </div>
+                    <div class="vehicle-item" data-value={vehicleTypeValue.NewHybridElectric.value} data-interest={vehicleTypeValue.NewHybridElectric.interest} data-maxtenure={vehicleTypeValue.NewHybridElectric.maxtenure} data-downpayment={vehicleTypeValue.NewHybridElectric.downpayment} onclick={handleCarLoanType}>
+                        <div class={styleForHybridElectric}>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40px" height="40px">
+                                ;
+                                <use href={newHybridURL}></use>
+                            </svg>
+                        </div>
+                        <p class="vehicle-item-name">{label.NewHybridElectric}</p>
+                    </div>
+                    <div class="vehicle-item" data-value={vehicleTypeValue.CertifiedPreOwned.value} data-interest={vehicleTypeValue.CertifiedPreOwned.interest} data-maxtenure={vehicleTypeValue.CertifiedPreOwned.maxtenure} data-downpayment={vehicleTypeValue.CertifiedPreOwned.downpayment} onclick={handleCarLoanType}>
+                        <div class={styleForPreOwned}>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40px" height="40px">
+                                ;
+                                <use href={preOwnedURL}></use>
+                            </svg>
+                        </div>
+                        <p class="vehicle-item-name">{label.PreOwnedCertified}</p>
+                    </div>
+                    <div class="vehicle-item" data-value={vehicleTypeValue.UsedVehicle.value} data-interest={vehicleTypeValue.UsedVehicle.interest} data-maxtenure={vehicleTypeValue.UsedVehicle.maxtenure} data-downpayment={vehicleTypeValue.UsedVehicle.downpayment} onclick={handleCarLoanType}>
+                        <div class={styleForUsed}>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40px" height="40px">
+                                ;
+                                <use href={usedVehicleURL}></use>
+                            </svg>
+                        </div>
+                        <p class="vehicle-item-name">{label.UsedVehicle}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="price-payment-div">
+                <div class="price-payment-item">
+                    <p class="price-payment-title" if:true={isVehicle}>{label.VehiclePrice}</p>
+                    <p class="price-payment-title" if:true={isHome}>{label.HomePrice}</p>
+                    <p class="price-payment-title" if:true={isPersonal}>{label.LoanPrice}</p>
+                    <div class="price-input">
+                        <select class="price-input-currency" oninput={handleCurrency}>
+                            <template for:each={currencyValues} for:item="curr">
+                                <option key={curr} value={curr}>{curr}</option>
+                            </template>
+                        </select>
+                        <input type="text" value={loanPrice} oninput={handleLoanPriceChange} onclick={handleFocus}>
+                    </div>
+                    <div class="price-input-error">
+                        <template if:true={checkPrice}>
+                             <p class="error">{errorMsg}</p>
+                        </template>
+                    </div>
+                </div>
+                <div class="price-payment-item">
+                    <p class="price-payment-title">{label.DownPayment}&nbsp;
+                        <!-- <span class="optional">{label.CDL_Optional}</span> -->
+                    </p>
+                    <div class="price-input">
+                        <p class="price-input-currency">
+                            {currency}
+                        </p>
+                        <input type="text" value={downPayment} oninput={handleDownPayment} onclick={handleFocus} disabled={idDownPayment}/>
+                    </div>
+                    <div class="price-input-error">
+                        <template if:true={checkDownPayment}>
+                            <p class="error">{downPaymentErrorMsg}</p>
+                        </template>
+                    </div>
+                </div>
+            </div>
+            <p class="type-heading">{label.LoanLength}&nbsp;<span class="in-months">{label.InMonths}</span></p>
+            <div class="loan-tenure-div">
+                 <select class="loan-tenure-select  " oninput={handleLoanTenureChange}>
+                            <template for:each={loanTenureValues} for:item="tenure">
+                                <option key={tenure} value={tenure}>{tenure}</option>
+                            </template>
+                </select>
+            </div>
+            <div class="Slider">
+                    <span class="slider-label">{label.InterestRate}</span>
+                    <span class="slider-value" style="pointer-events: none !important; user-select: none !important;">
+                        {interestRate}%
+                      </span>
+                </div>
+            <div>
+                <input type="range" 
+                    min={minInterestRate} 
+                    max={maxInterestRate} 
+                    value={interestRate}
+                    step={stepInterestRate} 
+                    class="custom-interestRate-input"
+                    onchange={handleInterestRateChange} readonly>
+            </div>
+            <div class="emi-details" if:true={emiCalculated}>
+                <div class="emi-item">
+                    <span class="label">{label.InterestRate}</span>
+                    <span class="value">{interestRate}%</span>
+                </div>
+                <div class="emi-item">
+                    <span class="label">{label.TotalInterest}</span>
+                    <span class="value">{currency} {UItotalInterest}</span>
+                </div>
+                <div class="emi-item">
+                    <span class="label">{label.PrincipalAmount}</span>
+                    <span class="value">{currency} {UIprincipalAmount}</span>
+                </div>
+                <div class="emi-item">
+                    <span class="label">{label.MonthlyEMI}</span>
+                    <span class="value">{currency} {UImonthlyEMI}</span>
+                </div>
+                <hr class="line"/>
+                <div class="emi-item">
+                    <span class="label">{label.TotalAmount}</span>
+                    <span class="value highlight-value">{currency} {UItotalAmount}</span>
+                </div>
+            </div>
+             <div class="apply-now">
+                <button class="apply-now-btn" onclick={handleCancleNow}>{label.Cancel}</button>
+                <button class="apply-now-btn" onclick={handleApplyNow}>{label.Calculate}</button>
+            </div>
+        </div>
+    </div>
+</template>

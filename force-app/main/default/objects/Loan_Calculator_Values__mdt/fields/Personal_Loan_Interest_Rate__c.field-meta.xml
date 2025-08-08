@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Personal_Loan_Interest_Rate__c</fullName>
+    <description>This rate is set by the business and used to calculate monthly payments for personal loans.</description>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Default interest rate used for personal loan EMI calculation.</inlineHelpText>
+    <label>Personal Loan Interest Rate</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <type>Percent</type>
+</CustomField>

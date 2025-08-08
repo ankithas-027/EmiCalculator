@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LoanType__c</fullName>
+    <description>Specify three loan types using a numbered format separated by commas. Example: 1:Auto Loan, 2:Home Loan, 3:Personal Loan. Only three types are allowed.</description>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Enter exactly three loan types in this format: 1:Auto Loan, 2:Home Loan, 3:Personal Loan.</inlineHelpText>
+    <label>LoanType</label>
+    <required>false</required>
+    <type>TextArea</type>
+</CustomField>

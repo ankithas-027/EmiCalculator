@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ButtonColor__c</fullName>
+    <description>This sets the font color of label text on buttons. Use a valid hex color code (e.g., #ffffff for white) or a standard color name (e.g., white, black, red).</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Enter the button text color using a hex code (e.g., #ffffff) or a color name (e.g., white).</inlineHelpText>
+    <label>ButtonColor</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

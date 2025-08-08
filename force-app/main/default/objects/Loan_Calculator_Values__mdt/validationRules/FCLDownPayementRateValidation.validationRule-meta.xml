@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FCLDownPayementRateValidation</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+    Auto_Loan_Down_Payment_Rate__c &lt; 0,
+    Auto_Loan_Down_Payment_Rate__c &gt; 100,
+    
+    Home_Loan_Down_Payment_Rate__c &lt; 0,
+    Home_Loan_Down_Payment_Rate__c &gt; 100,
+    
+    Personal_Loan_Down_Payment_Rate__c &lt; 0,
+    Personal_Loan_Down_Payment_Rate__c &gt; 100
+)</errorConditionFormula>
+    <errorMessage>Down Payment Rates must be between 0 and 100 for the following fields:
+- Auto Loan Down Payment Rate
+- Home Loan Down Payment Rate
+- Personal Loan Down Payment Rate</errorMessage>
+</ValidationRule>

@@ -1,0 +1,357 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+:host {
+    --calBg: #000000;
+    --fontColor : #000000;
+    --fontFamily : 'Gotham Bold', 'Arial', sans-serif;
+    --buttonsBackgroundcolor : #000000;
+    --buttonsTextColor : #000000;
+    --backgroundbeforeActive : #000000;
+    --backgroundafterActive : #000000;
+    --fontInputColor       : #000000;
+}
+.wrapper {
+	/* width: 550px; */
+    width: 100%;
+    height: auto;
+	background: var(--calBg);
+	border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.wrapper .container{
+    width: 90%;
+    margin: 0px auto;
+    padding: 3% 0;
+}
+.wrapper .container .title{
+	font-weight: 800;
+    /* font-size: 32px; */
+    font-size: 1.4rem;
+    color: var(--fontColor);
+    line-height: 27.35px;
+    padding-top: 4%;
+    margin: 0px 0 9% 0;
+    font-family: var(--fontFamily);
+}
+.wrapper .container .type-heading {
+	/* font-size: 15px; */
+    font-size: 0.8rem;
+    color: var(--fontColor);
+    font-weight: 900;
+    margin: 0 0 8px 0;
+    font-family: var(--fontFamily);
+}
+.wrapper .container .loan-type-div {
+	display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+/* -----------------------------------------------vehicle div stle-------------------------------------------------------------------------- */
+
+.wrapper .container .loan-type-div {
+	display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.wrapper .container .loan-type-div .loan-item{
+	width: 112px;
+}
+
+.wrapper .container .loan-type-div .loan-item .icon {
+  width: 100%;
+  height: 64px;
+  background: var(--backgroundbeforeActive);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+  border: 1px solid black;
+}
+
+.wrapper .container .loan-type-div .loan-item .icon:hover, .wrapper .container .loan-type-div .loan-item .active {
+  background: var(--backgroundafterActive);
+  cursor: pointer;
+}
+
+.wrapper .container .loan-type-div .loan-item .loan-item-name {
+	margin: 5px 0 0 0;
+    color: var(--fontColor);
+    font-size: 12px;
+    text-align: center;
+    font-weight: 400;
+    line-height: 1vw;
+    font-family: var(--fontFamily);
+}
+
+/* -----------------------------------------------vehicle div stle-------------------------------------------------------------------------- */
+
+.wrapper .container .vehicle-type-div {
+	display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.wrapper .container .type-heading-vehicle {
+	/* font-size: 15px; */
+    font-size: 1vw;
+    color: var(--fontColor);
+    font-weight: 900;
+    margin: 18px 0 8px 0;
+    font-family: var(--fontFamily);
+}
+
+.wrapper .container .vehicle-type-div .vehicle-item{
+	width: 112px;
+}
+
+.wrapper .container .vehicle-type-div .vehicle-item .icon {
+	width: 94%;
+  height: 64px;
+  background: var(--backgroundbeforeActive);;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+  border: 1px solid black;
+}
+
+.wrapper .container .vehicle-type-div .vehicle-item .icon:hover, .wrapper .container .vehicle-type-div .vehicle-item .active {
+  background: var(--backgroundafterActive);
+  cursor: pointer;
+}
+
+.wrapper .container .vehicle-type-div .vehicle-item .vehicle-item-name {
+	margin: 5px 0 0 0;
+    color: var(--fontColor);
+    font-size: 12px;
+    text-align: center;
+    font-weight: 400;
+    line-height: 15px;
+    font-family: var(--fontFamily);
+}
+
+/*------------------------------------------------------ price payment div style------------------------------------------------------- */
+.wrapper .container .price-payment-div {
+	margin: 20px 0 0 0;
+	display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.wrapper .container .price-input-error {
+    height: 30px;
+}
+
+.wrapper .container .price-payment-div .price-payment-item {
+	width: 48%;
+}
+
+.wrapper .container .price-payment-div .price-payment-item .price-payment-title {
+	font-size:0.8rem;
+    color: var(--fontColor);
+    font-weight: 900;
+    margin: 0 0 8px 0;
+    font-family: var(--fontFamily);
+}
+.wrapper .container .price-payment-div .price-payment-item .price-payment-title  .optional {
+    font-weight: 400;
+    font-family: var(--fontFamily);
+}
+
+.wrapper .container .price-payment-div .price-payment-item .price-input .price-input-currency{
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--fontInputColor);
+    border: none;
+    outline: none;
+    font-family: var(--fontFamily);
+}
+
+.wrapper .container .price-payment-div .price-payment-item .price-input {
+	background: var(--backgroundbeforeActive);;
+    width: 100%;
+    height: 40px;
+    border-radius: 3px;
+    font-size: 1rem;
+    padding-left: 15px;
+    font-family: var(--fontFamily);
+    font-weight: 100;
+    display: flex;
+    align-items: center;
+    color: var(--fontInputColor);
+    border: 1px solid black;
+}
+
+.wrapper .container .price-payment-div .price-payment-item .price-input input:hover{
+    cursor: pointer;
+}
+
+.wrapper .container .price-payment-div .price-payment-item .price-input input {
+	background: none;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    width: 100%;
+    text-align: right;
+	padding-right: 10px;
+	font-weight: 600;
+    font-family: var(--fontFamily);
+}
+
+/* --------------------------------------------------------loan tenure div style ---------------------------------------------------------------- */
+
+.wrapper .container .loan-tenure-div{
+	display: flex;
+    width: 100%;
+    justify-content: space-between;
+   
+}
+
+.wrapper .container .loan-tenure-div .loan-tenure-select{
+    width: 100%;
+     height: 52px;  
+    padding-left: 5%;
+    color: var(--fontInputColor);
+    font-weight: 600;
+    font-family: var(--fontFamily);
+    font-size: 1rem;
+    appearance: none; /* Remove default arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    /* background: url('https://cdn-icons-png.flaticon.com/512/2989/2989988.png') no-repeat right 10px center; */
+    background-color: var(--backgroundbeforeActive);
+    background-size: 16px;
+    padding-right: 30px;
+    border: 1px solid black;
+    border-radius: 4px;
+}
+
+.wrapper .container .loan-tenure-div .loan-tenure-item {
+	width: 65px;
+    height: 52px;
+    background: white;
+    border-radius: 3px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--fontInputColor);
+    font-family: var(--fontFamily);
+}
+
+.wrapper .container .loan-tenure-div .loan-tenure-item:hover, .wrapper .container .loan-tenure-div .active {
+	background: orange;
+	color: var(--fontColor);
+    cursor: pointer;
+}
+.wrapper .container .type-heading .in-months {
+    font-weight: 400;
+    font-family: var(--fontFamily);
+}
+
+/*------------------------------------------------------- emi details div style----------------------------------------------------------------  */
+.wrapper .container .emi-details {
+    width: 100%;
+    margin: 42px 0 30px 0;
+}
+
+.wrapper .container .emi-details .emi-item {
+	display: flex;
+	justify-content: space-between;
+	margin: 0 0 3px 0;
+}
+
+.wrapper .container .emi-details .emi-item .label, .wrapper .container .emi-details .emi-item .value {
+	font-weight: 400;
+    font-size: 0.8rem;
+    color: var(--fontColor);
+    font-family: var(--fontFamily);
+}
+
+.wrapper .container .emi-details .emi-item .label{
+    font-weight: 500;
+    font-family: var(--fontFamily);
+}
+.wrapper .container .emi-details .emi-item .highlight-value {
+    font-weight: 700;
+    font-family: var(--fontFamily);
+}
+.line {
+	margin: 5px 0;
+}
+
+/* -----------------------------------------------------------apply button style---------------------------------------------------------- */
+
+.wrapper .container .apply-now {
+	width: 100%;
+    display: flex;
+	justify-content: space-between;
+}
+
+.wrapper .container .apply-now .apply-now-btn {
+	width: 45%;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background: var(--buttonsBackgroundcolor);
+    font-family: var(--fontFamily);
+    color: var(--buttonsTextColor);
+    /* font-size: 24px; */
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 5%;
+}
+
+
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+/* input[type=number] {
+  -moz-appearance: textfield;
+} */
+
+.error {
+    font-family: var(--fontFamily);
+    font-size: 13px;
+    color: var(--fontColor);
+}
+
+.custom-interestRate-input{
+    width: 100%;
+    margin-top: 15px;
+    accent-color: var(--backgroundbeforeActive);
+  }
+  .Slider{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3%;
+  }
+  .slider-label{
+    width: 40%;
+    height: 100%;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-align: left;
+    color: var(--fontColor);
+    line-height: 19.08px;
+  }
+  .slider-value {
+    width: 10%;
+    height : 100%;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-align: center;
+    color: var(--fontColor);
+  }
